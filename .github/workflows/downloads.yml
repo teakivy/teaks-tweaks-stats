@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
-          ref: main
+          ref: master
 
       - name: Fetch download counts
         shell: bash
@@ -135,5 +135,5 @@ jobs:
             echo 'Download counts have not changed.'
           else
             git commit -m 'Update download badge'
-            git push origin HEAD:refs/heads/main
+            git push origin HEAD:refs/heads/master
           fi
